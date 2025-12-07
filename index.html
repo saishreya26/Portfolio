@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreya C S| Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <style>
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+
+</head>
+<body>
+  <script>AOS.init({ once: true, duration: 900, easing: 'ease-in-out' });</script>
+
+  <nav class="navbar">
+    <div class="logo">Shreya C S</div>
+    <ul class="menu-bar">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="sec1" id="home">
+    <div class="sec-1-1" data-aos="fade-right">
+      <img src="assetd/assets/shreya_img.jpg" alt="Profile Picture" class="profile-pic" />
+    </div>
+    <div class="sec-1-2" data-aos="fade-left">
+      <span>Hello, I'm</span>
+      <h1>Shreya C S</h1>
+      <span>Upcoming Associate Consultant at Conneqtion Group</span>
+      <p>I am passionate about Programming.</p>
+      <div class="buttons">
+        <a href="https://www.linkedin.com/in/shreya-cs26/" target="_blank"><button>LinkedIn</button></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about" data-aos="fade-up">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+
+      <p>Hello! I'm <strong>Shreya C S</strong>, I’m a tech enthusiast who loves turning ideas into interactive digital experiences. I enjoy learning new tools, experimenting with projects, and challenging myself to grow every day. I aim to build applications that are both functional and delightful for users.
+<h1>Education</h1>
+  <p><b>Bachelor of Technology in Computer Science and Engineering</b></p>
+  <p>New Horizon College of Engineering with specialization in Data Science.</p>
+  <br>
+   <h1>Technical Skills</h1>
+  <p><b>Programming Languages:</b> C, Python, Java</p>
+  <p><b>Web Technologies:</b> HTML, CSS</p>
+  <p><b>Concepts:</b> Object-Oriented Programming (OOP), Data Structures and Algorithms (DSA)</p>
+  <br>
+  <h1>Career Objective</h1>
+  <p>Eager to pursue a career as a Software Engineer, leveraging my skills in front-end development and my commitment to continuous learning in the field of software engineering.</p>ommitment to continuous learning in the field of software engineering.<br>
+
+</p>
+
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <h2>🚀 My Projects</h2>
+    <div class="project-list">
+      <div class="project-card" data-aos="fade-up">
+        <h3>AI Financial Advisor</h3>
+        <p>Helps users to smartly manage their finance using AI</p>
+        <a href="https://github.com/saishreya26/SmarterMoneyDec" target="_blank">Explore ➜</a>
+      </div>
+   <div class="project-card" data-aos="zoom-in-up">
+        <h3>Multi Lingual Translator</h3>
+        <p>Web application that uses Google Trans library and helps transalate paragraphs to multiple languages simultaneously
+          .</p>
+        <a href="https://github.com/saishreya26/multi_lang_trans" target="_blank">Explore ➜</a>
+      </div>
+      <div class="project-card" data-aos="zoom-in-up">
+        <h3>Estimated Time of Arrival</h3>
+        <p>Uses Gradient booster Regressor to calculate the ETA for a employee to reach office</p>
+        <a href="https://github.com/saishreya26/14PseudoProgrammers" target="_blank">Explore ➜</a>
+      </div>
+
+      <div class="project-card" data-aos="zoom-in-up">
+        <h3>Hotel Booking Analysis</h3>
+        <p>Uses seniment analyses to analyse the feedback of the customer.</p>
+        <a href="https://github.com/saishreya26/Hotel-booking-analysis" target="_blank">Explore ➜</a>
+      </div>
+
+    </div>
+  </section>
+
+  
+
+
+
+
+
+<!-- Contact Section -->
+  <section class="contact-section" id="contact" data-aos="fade-up">
+    <h2 class="section-title">📬 Contact Me</h2>
+    <div class="contact-card" data-aos="zoom-in">
+      <p><strong>Email:</strong> <a href="mailto:@gmail.com">saishreya2608@gmail.com</a></p>
+       <p><strong>Phone:</strong> <a href="tel:+918310445642">+91 8310445642/a></p>
+      <p><strong>Connect with me:</strong></p>
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/shreya-cs26/">LinkedIn</a>
+        <a href="https://github.com/saishreya26" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+
+  <script>
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target); // Optional: animate once
+        }
+      });
+    },
+    { threshold: 0.1 }
+  );
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
